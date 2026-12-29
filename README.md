@@ -2,6 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Validator](https://img.shields.io/badge/self--test-python%20scripts%2Fvalidate.py-blue)](#verify)
+[![Directory](https://img.shields.io/badge/Directory-freecodexskills.top-0f766e)](https://www.freecodexskills.top)
 
 A **compositional OpenAI Codex CLI workbench** pairing layered `AGENTS.md` templates, a safe `workspace-write` `.codex/config.toml`, three modular `.agents/skills/` workflows, and a GitHub Actions PR-check template.
 
@@ -41,3 +42,11 @@ cp -r .agents/skills /path/to/your-repo/.agents/
 ```bash
 python3 scripts/validate.py
 ```
+
+## Live Setup Guide, Interactive Tools & More
+
+- **Setup Guide & Overview**: [Free Codex Skills — codex-agents-ci-workbench](https://www.freecodexskills.top/tool/codex-agents-ci-workbench)
+- **Browse Category**: [AGENTS.md & Rules on Free Codex Skills](https://www.freecodexskills.top/category/agents-md-rules)
+- **Free Interactive Tools**: [Token Calculator, Config Generator & Quota Reset Estimator](https://www.freecodexskills.top/tools)
+- **Guides & Playbooks**: [Practical setup guides on Free Codex Skills](https://www.freecodexskills.top/guides)
+- **Submit or Request Custom Work**: [Submit a skill](https://www.freecodexskills.top/submit) · [Custom engineering & integrations](https://www.freecodexskills.top/custom-dev)

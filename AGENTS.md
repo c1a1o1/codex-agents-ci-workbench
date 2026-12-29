@@ -14,3 +14,6 @@
 2. Wrap multi-step billing, credit, or entitlement updates in database transactions.
 3. Verify external API or CLI outputs strictly; report exact exit codes.
 4. Keep specialized playbooks in `.agents/skills/*/SKILL.md` instead of bloating `AGENTS.md`.
+
+---
+*Reference & setup guide: [Free Codex Skills](https://www.freecodexskills.top/tool/codex-agents-ci-workbench)*

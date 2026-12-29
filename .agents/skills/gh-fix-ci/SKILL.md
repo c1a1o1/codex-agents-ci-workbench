@@ -10,3 +10,6 @@ description: Inspect failing GitHub Actions checks, reproduce the failure locall
 3. Reproduce the exact failing command locally (match env vars, Python/Node version, flags).
 4. Fix the underlying bug with the smallest diff; do not silence lint rules or skip failing tests.
 5. Re-run the exact CI command locally and confirm exit code `0` before pushing.
+
+---
+*Reference & setup guide: [Free Codex Skills](https://www.freecodexskills.top/tool/codex-agents-ci-workbench)*
