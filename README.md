@@ -37,6 +37,8 @@ cp .codex/config.toml /path/to/your-repo/.codex/
 cp -r .agents/skills /path/to/your-repo/.agents/
 ```
 
+> **More in this category:** Browse **111+ free AGENTS.md & Rules skills** (866+ total in the directory) on [Free Codex Skills](https://www.freecodexskills.top/category/agents-md-rules).
+
 ## Verify
 
 ```bash
